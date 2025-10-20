@@ -84,12 +84,21 @@ view the pivot tables via pdf and image/png
 
 Use slicers and filters to explore the data interactively
 
+Sample of clean raw and clean dataset:
+
+Below is a sample of the raw and clean data set respectively
+
+
+COMPLETE DATASET
+
 Link to view dashboard and pivot table on Excel:
 https://github.com/Kenjunior46/customer-Sales-Analysis/blob/main/customer_sales_excel_view.xlsx
 
 🔗 Connect with Me
 
 Feel free to connect or reach out for collaboration or feedback:
+
 Linkedin: www.linkedin.com/in/prosper-kenneth-6786a8364
 
 Email: prosperkenneth47@gmail.com
+
