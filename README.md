@@ -55,8 +55,8 @@ Online customers spend more on average
 Beverages and Milk Products are top-selling categories
 
 📁 File Structure
-├── Raw Data (Excel file)
-├── Cleaned Data (Excel file)
+├── Raw Data (complete and sample)
+├── Cleaned Data (complete and sample)
 ├── Pivot Tables
 ├── Dashboard 
 └── README.md
@@ -84,9 +84,9 @@ view the pivot tables via pdf and image/png
 
 Use slicers and filters to explore the data interactively
 
-Sample of clean raw and clean dataset:
+SAMPLE OF CLEANED AND RAW DATA SET:
 
-Below is a sample of the raw and clean data set respectively
+Below is a sample of the CLEAN and RAW data set respectively:- located at the bottom of the main branch (the two last files) 
 
 
 COMPLETE DATASET
@@ -102,3 +102,4 @@ Linkedin: www.linkedin.com/in/prosper-kenneth-6786a8364
 
 Email: prosperkenneth47@gmail.com
 
+Author: Kenjunior46
